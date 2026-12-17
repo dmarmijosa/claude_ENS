@@ -20,4 +20,17 @@ Solo se admiten fuentes de este listado en `/update-regulations`. Añadir nuevas
 | `pae-a11y` | Observatorio de Accesibilidad (PAe) | https://administracionelectronica.gob.es |
 
 ## Pendiente de incorporar
-_(lo rellena `/update-regulations` cuando detecta normativa nueva relacionada)_
+_(lo rellena `/update-regulations` cuando detecta normativa nueva relacionada; decide el usuario)_
+
+| Detectado | Qué | Origen | Acción sugerida |
+|---|---|---|---|
+| 2026-12-17 | Posible modificación del ENS por **RD 1125/2024, de 5 de noviembre** (BOE-A-2024-22935), disposición adicional segunda | Resumen del texto consolidado BOE (no leído literalmente) | Verificar en el BOE; probablemente no afecta a las medidas del Anexo II |
+| 2026-12-17 | **Reglamento Delegado (UE) 2025/1535** y **Reglamento de Ejecución (UE) 2025/2392** (CRA) | Comisión Europea | Incorporar a `eu-cra.md` la lista de productos importantes/críticos |
+| 2026-12-17 | **Propuesta de modificación de NIS2** (Comisión, 20/01/2026) | Comisión Europea | Vigilar; no adoptada a la fecha |
+| 2026-12-17 | **WCAG 2.2** (Rec. W3C 12/12/2024) | W3C | Valorar evaluar 2.2 AA cuando EN 301 549 / normativa española la exija |
+| 2026-12-17 | **EN 301 549 V4.1.1** | ETSI | Leer el PDF y confirmar la versión de WCAG referenciada |
+| 2026-12-17 | Transposición española de NIS2 | BOE (búsqueda fallida) | Comprobar manualmente en el BOE |
+
+## Limitaciones conocidas de las fuentes
+- **EUR-Lex** devuelve HTTP 202 sin contenido a peticiones automáticas: el CRA, NIS2 y el Reglamento de IA deben
+  verificarse manualmente en el navegador o pegando el texto en la sesión.

@@ -1,16 +1,24 @@
 # Cyber Resilience Act — Reglamento (UE) 2024/2847
 
-> **Borrador.** Resumen de memoria; contrastar con EUR-Lex mediante `/update-regulations`. `Verificado: no`.
+> **Estado parcial.** EUR-Lex no permitió la descarga automática (2026-12-17). El **calendario** está verificado con la
+> página oficial de la Comisión Europea; los **anexos** siguen siendo un resumen de memoria: `Verificado: no`.
 
 ## Ámbito
 Productos con elementos digitales comercializados en la UE (hardware y software). Existen exclusiones y regímenes
 específicos (p. ej. ciertos productos ya regulados por normativa sectorial). El software libre no comercial tiene un
-tratamiento diferenciado.
+tratamiento diferenciado. `Verificado: no`
 
-## Calendario (pendiente de verificar)
-- Entrada en vigor: diciembre de 2024.
-- Obligaciones de notificación de vulnerabilidades explotadas e incidentes: septiembre de 2026.
-- Aplicación general de los requisitos: diciembre de 2027.
+## Calendario — `Verificado: sí (2026-12-17, fuente: digital-strategy.ec.europa.eu)`
+- Entrada en vigor: **10 de diciembre de 2024**.
+- Disposiciones sobre organismos de evaluación de la conformidad (capítulo IV): **11 de junio de 2026** (ya aplicable).
+- Obligaciones de notificación del art. 14 (vulnerabilidades explotadas activamente e incidentes graves):
+  **11 de septiembre de 2026** (**ya aplicable**).
+- Aplicación general de los requisitos: **11 de diciembre de 2027**.
+
+## Actos complementarios publicados (según la Comisión; no modifican el texto del CRA)
+- Reglamento Delegado (UE) 2025/1535 de la Comisión, de 29 de julio de 2025 (exclusión de ciertos productos).
+- Reglamento de Ejecución (UE) 2025/2392 de la Comisión, de 28 de noviembre de 2025 (descripciones técnicas de
+  productos importantes y críticos). Relevante para saber si un producto requiere evaluación de terceros.
 
 ## Anexo I, Parte I — Requisitos de seguridad del producto (resumen)
 - Sin vulnerabilidades explotables conocidas en la comercialización.

@@ -36,7 +36,7 @@ Para cada llamada al modelo, comprueba:
   entrada (p. ej. un importe calculado por el modelo se recalcula o se acota).
 - **Fallo seguro:** qué ocurre si la aserción falla (reintento acotado, fallback, error controlado) y no se propaga
   la salida inválida.
-- **Salida tratada como no confiable (OWASP LLM05):** nunca se pasa sin validar a SQL, shell, `eval`, HTML
+- **Salida tratada como no confiable (OWASP LLM10:2026):** nunca se pasa sin validar a SQL, shell, `eval`, HTML
   (`innerHTML`), rutas de fichero, URLs (SSRF) ni a llamadas a herramientas con efectos.
 - **Tests y evals:** existencia de tests con aserciones sobre respuestas del modelo (pytest/jest con mocks,
   promptfoo, DeepEval, Ragas, OpenAI Evals, LangSmith…), conjuntos de casos de regresión, umbrales de calidad en CI.
@@ -44,18 +44,18 @@ Para cada llamada al modelo, comprueba:
 - **Determinismo de pruebas:** modelo y versión fijados (no alias "latest"), temperatura y parámetros explícitos en
   los tests.
 
-## 3. Seguridad específica de LLM (OWASP Top 10 for LLM Applications)
-- **Inyección de prompts (LLM01):** entrada de usuario o documentos externos (RAG, web, emails) concatenados al prompt
+## 3. Seguridad específica de LLM (OWASP Top 10 for LLM Applications 2026, ver `normativa/ia.md`)
+- **Inyección de prompts (LLM01:2026):** entrada de usuario o documentos externos (RAG, web, emails) concatenados al prompt
   sin delimitar; instrucciones del sistema mezcladas con datos.
-- **Divulgación de información sensible (LLM02):** datos personales o secretos enviados al proveedor; prompts y
+- **Divulgación de información sensible (LLM02:2026):** datos personales o secretos enviados al proveedor; prompts y
   respuestas registrados en logs con PII.
-- **Agencia excesiva (LLM06):** herramientas/funciones con permisos amplios, sin lista blanca, sin confirmación humana
+- **Agencia excesiva (LLM03:2026):** herramientas/funciones con permisos amplios, sin lista blanca, sin confirmación humana
   para acciones destructivas.
-- **Filtración del prompt de sistema (LLM07):** secretos o lógica de autorización dentro del prompt.
-- **Vectores y embeddings (LLM08):** RAG sin control de acceso por documento (fuga entre usuarios/tenants).
-- **Consumo sin límites (LLM10):** sin `max_tokens`, timeouts, límite de iteraciones en agentes, rate limiting ni
+- **Exposición de contexto oculto (LLM08:2026):** secretos, lógica de autorización o datos internos dentro del prompt de sistema o del contexto.
+- **Vectores y embeddings (LLM09:2026):** RAG sin control de acceso por documento (fuga entre usuarios/tenants).
+- **Consumo sin límites (LLM06:2026):** sin `max_tokens`, timeouts, límite de iteraciones en agentes, rate limiting ni
   control de coste.
-- **Cadena de suministro (LLM03):** modelos descargados sin verificar origen/hash, `pickle`/`torch.load` sin
+- **Cadena de suministro (LLM04:2026):** modelos descargados sin verificar origen/hash, `pickle`/`torch.load` sin
   `weights_only`, `trust_remote_code=True`.
 
 ## 4. Reglamento de IA de la UE (resumen; marcar si `Verificado: no`)
