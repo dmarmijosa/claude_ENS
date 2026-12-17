@@ -1,0 +1,16 @@
+# Informes: pueden contener hallazgos sensibles del proyecto revisado
+informes/*
+!informes/PLANTILLA.md
+!informes/.gitkeep
+
+# Configuración local de Claude Code
+.claude/settings.local.json
+.claude/.setup-done
+
+# Secretos (por si acaso)
+.env
+.env.*
+!.env.example
+
+# Sistema
+.DS_Store
